@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>ExperimentsHW2</title>
+</head>
+<body>
+    <p>here is a templat but YOU can't see,sorry</p>
+    <template id="user-card">
+        <p>can you see?</p>
+    </template>
+    <p>now picture!</p>
+    <picture>
+        <source media="(min-width: 650px)" srcset ="https://wallpapers.com/images/file/hi-bubble-speech-rg5x0jj9qxyamv0x.jpg">
+        <img src = "https://thumbs.dreamstime.com/b/hi-icon-greet-hello-symbol-flat-vector-illustration-63450531.jpg" alt = "image of hi" styke = "width: 10; height: 10">
+    </picture>
+    <audio controls>
+        <source src="audio1 copy.ogg"  type="audio/ogg">
+        <source src="audio1.mp3"  type="audio/mpeg">
+        Can't support 
+    </audio>
+    <video controls>
+        <source src = "video1.mp4" type = "video/mp4">
+        <source src = "video1 copy.webm" type = "video/webm">
+        can't support 
+    </video>
+    
+    
+            <canvas id="myCanvas" width="200" height="100">
+                don't support canvas display
+            </canvas>
+            
+            <script>
+                const canvas = document.getElementById('myCanvas');
+                const ctx = canvas.getContext('2d');
+                
+                ctx.fillStyle = '#ffc0cb';
+                ctx.fillRect(10, 10, 100, 50);
+                
+            </script>
+</html>
